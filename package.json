@@ -28,7 +28,7 @@
     "modern-normalize": "3.0.1",
     "purgecss": "9.1.0",
     "renovate": "45.38.0",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "stylelint": "18.2.0"
   },
   "type": "module"
