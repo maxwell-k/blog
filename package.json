@@ -29,7 +29,7 @@
     "purgecss": "9.1.0",
     "renovate": "45.49.6",
     "rimraf": "6.1.6",
-    "stylelint": "18.2.0"
+    "stylelint": "18.3.0"
   },
   "type": "module"
 }
