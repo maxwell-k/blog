@@ -20,7 +20,7 @@ cssbeautifier==2.0.3
     # via djlint
 djlint==1.54.16
     # via blog (pyproject.toml)
-docutils==0.23.1
+docutils==0.23.2
     # via pelican
 editorconfig==0.17.1
     # via
