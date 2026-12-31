@@ -16,7 +16,7 @@ click==8.5.1
     #   reuse
 colorama==0.4.6
     # via djlint
-cssbeautifier==2.0.3
+cssbeautifier==2.1.0
     # via djlint
 djlint==1.55.6
     # via blog (pyproject.toml)
