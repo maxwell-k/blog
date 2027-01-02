@@ -27,7 +27,7 @@
     "lightningcss": "1.33.0",
     "modern-normalize": "3.0.1",
     "purgecss": "9.1.0",
-    "renovate": "45.49.6",
+    "renovate": "45.60.0",
     "rimraf": "6.1.7",
     "stylelint": "18.3.0"
   },
